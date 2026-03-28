@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Async Example</h2>
+
+<script>
+function fetchData() {
+  return new Promise((resolve) => {
+    setTimeout(() => resolve("Data Loaded"), 2000);
+  });
+}
+
+async function getData() {
+  let data = await fetchData();
+  document.write(data);
+}
+
+getData();
+</script>
+
+</body>
+</html>

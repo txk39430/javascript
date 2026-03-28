@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>All Built-in Functions Demo</h2>
+
+<script>
+
+// 1. Alert
+alert("Welcome to the JS Demo!");
+
+// 2. Confirm
+let proceed = confirm("Do you want to continue?");
+
+if (!proceed) {
+  alert("You chose to exit.");
+} else {
+
+  // 3. Prompt (user input)
+  let input = prompt("Enter a number:");
+
+  // 4. Convert input
+  let intVal = parseInt(input);
+  let floatVal = parseFloat(input);
+
+  // 5. Check if valid number
+  if (isNaN(input)) {
+    alert("Invalid input! Not a number.");
+  } else {
+
+    // Show results
+    alert("Integer value: " + intVal);
+    alert("Float value: " + floatVal);
+
+    // 6. Eval (simple calculation)
+    let expression = prompt("Enter a math expression (e.g. 10 + 5):");
+
+    let result = eval(expression);
+
+    alert("Result of expression: " + result);
+  }
+}
+
+</script>
+
+</body>
+</html>
