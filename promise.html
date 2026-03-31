@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+let p = new Promise(function(resolve){
+  resolve("Done");
+});
+
+p.then(function(data){
+  document.write(data);
+});
+</script>
+</body>
+</html>

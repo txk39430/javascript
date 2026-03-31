@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+function outer(){
+  let val = 100;
+  return function(){
+    return val;
+  }
+}
+
+let fn = outer();
+document.write(fn());
+</script>
+</body>
+</html>

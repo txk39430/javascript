@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+function hof(fn){
+  return fn(5);
+}
+
+let result = hof(function(x){
+  return x * 2;
+});
+
+document.write(result);
+</script>
+</body>
+</html>
