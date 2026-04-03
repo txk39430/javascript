@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+//  FUNCTION RETURNING MULTIPLE VALUES 
+function calculate(a, b)
+{
+    const add = a + b;
+    const subtract = a - b;
+    const multiply = a * b;
+    const divide = a / b;
+
+    return [add, subtract, multiply, divide];
+}
+
+
+//  DESTRUCTURING FUNCTION RETURN 
+const [add, sub, mul, div] = calculate(5, 10);
+
+
+//  OUTPUT 
+console.log("Addition = " + add);
+console.log("Subtraction = " + sub);
+console.log("Multiplication = " + mul);
+console.log("Division = " + div);
+
+
+</script>
+
+</body>
+</html>

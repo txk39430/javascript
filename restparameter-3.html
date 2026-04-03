@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+//  OLD WAY (arguments object) 
+function AddOld() {
+    console.log(arguments);
+
+    let sum = 0;
+
+    for (let i in arguments) {
+        sum += arguments[i];
+    }
+
+    document.write("Old Sum: " + sum + "<br>");
+}
+
+// Examples
+AddOld(5, 10);
+AddOld(5, 10, 15);
+AddOld(5, 10, 15, 20, 25);
+
+
+//  REST PARAMETER (ES6) 
+function Add(value, gender, ...args) {
+    console.log(args);
+
+    let sum = 0;
+
+    for (let i in args) {
+        sum += args[i];
+    }
+
+    document.write("Name: " + value + " | Gender: " + gender + "<br>");
+    document.write("Sum: " + sum + "<br>");
+}
+
+
+Add("Adil", "Male", 5, 10);
+Add("Adil", "Male", 5, 10, 15, 20);
+
+</script>
+
+</body>
+</html>

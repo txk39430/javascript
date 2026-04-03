@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+//  ORIGINAL ARRAY 
+var fruits = ["Apple", "Mango", "Grapes", "Guava", "Apricot", "Banana"];
+
+
+//  OLD WAY 
+var fruit1 = fruits[0];
+var fruit2 = fruits[1];
+var fruit3 = fruits[2];
+
+
+//  BASIC DESTRUCTURING 
+var [fruit1, fruit2, fruit3] = fruits;
+
+
+//  SKIP VALUES 
+var [, , fruit2, , fruit3] = fruits;
+
+
+//  REST OPERATOR 
+var [fruit1, fruit2, ...favFruits] = fruits;
+
+console.log(fruit1);      // Apple
+console.log(fruit2);      // Mango
+console.log(favFruits);   // ["Grapes","Guava","Apricot","Banana"]
+
+
+//  DEFAULT VALUES 
+var arr = [10];
+var [val1 = 5, val2 = 20] = arr;
+
+console.log(val1);  // 10 if array empty then 5 (default value)
+console.log(val2);  // 20
+
+
+</script>
+
+</body>
+</html>

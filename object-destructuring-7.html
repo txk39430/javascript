@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Object Destructuring Practice</title>
+</head>
+<body>
+
+<script>
+
+// old way (before ES6)
+
+// let person = {
+//     firstName: "Amit",
+//     lastName: "Kumar"
+// };
+
+// let fname = person.firstName;
+// let lname = person.lastName;
+
+// document.write(fname + "<br>");
+// document.write(lname);
+
+
+
+// simple destructuring
+
+// let person = {
+//     firstName: "Amit",
+//     lastName: "Kumar"
+// };
+
+// let { firstName, lastName } = person;
+
+// document.write(firstName + "<br>");
+// document.write(lastName);
+
+
+
+// rename variables while destructuring
+
+// let person = {
+//     firstName: "Amit",
+//     lastName: "Kumar"
+// };
+
+// let { firstName: fname, lastName: lname } = person;
+
+// document.write(fname + "<br>");
+// document.write(lname);
+
+
+
+// what happens if property doesn't exist
+
+// let person = {
+//     firstName: "Ali",
+//     lastName: "Ansari"
+// };
+
+// let { firstName, lastName, middleName } = person;
+
+// document.write(firstName + "<br>");
+// document.write(lastName + "<br>");
+// document.write(middleName); // will show undefined
+
+
+
+// this will break because function returns null
+
+// function ReturnNull() {
+//     return null;
+// }
+
+// let { firstName, lastName, age } = ReturnNull();
+
+// document.write(firstName);
+
+
+
+// safer way (use empty object fallback)
+
+// function ReturnNull() {
+//     return null;
+// }
+
+// let { firstName, lastName, age } = ReturnNull() || {};
+
+// document.write(firstName + "<br>");
+// document.write(lastName + "<br>");
+// document.write(age);
+
+
+
+// nested object example
+
+let employee = {
+    id: 205,
+    name: {
+        firstName: "Ali",
+        lastName: "Ansari"
+    },
+    gender: "Male"
+};
+
+let {
+    name: { firstName, lastName }
+} = employee;
+
+document.write(firstName + "<br>");
+document.write(lastName);
+
+
+
+// function parameter destructuring
+
+// const user = {
+//     name: "John",
+//     email: "john@gmail.com"
+// };
+
+// function printUser({ name, email }) {
+//     document.write(name + "<br>");
+//     document.write(email);
+// }
+
+// printUser(user);
+
+
+</script>
+
+</body>
+</html>

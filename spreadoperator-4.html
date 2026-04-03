@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+// ARRAY DESTRUCTURING WITH SPREAD
+let arr = [10, 20, 30, 40];
+const [a, b, c, d] = [...arr];
+
+console.log("Destructuring:");
+console.log(a, b, c, d);
+
+
+// MERGING ARRAYS 
+let arr1 = [10, 20, 30, 40];
+let arr2 = [50, 60, 70, 80];
+
+// Old way
+let arr3_old = arr1.concat(arr2);
+
+// Spread way
+let arr3 = [...arr1, ...arr2];
+
+console.log("Merged Array:");
+console.log(arr3);
+
+
+// REFERENCE VS COPY 
+let original = [10, 20, 30, 40];
+
+// Reference (same memory)
+let refCopy = original;
+
+// Real copy using spread
+let realCopy = [...original];
+
+console.log("Before push:");
+console.log(original);
+console.log(refCopy);
+console.log(realCopy);
+
+// Modify original
+original.push(50);
+
+console.log("After push:");
+console.log(original);   // changed
+console.log(refCopy);    // changed (same reference)
+console.log(realCopy);   // unchanged (real copy)
+
+//  OBJECT SPREAD 
+let obj1 = {
+    name: "Adil",
+    gender: "Male"
+};
+
+let obj2 = {
+    age: 30
+};
+
+// Correct way to merge objects
+let obj3 = { ...obj1, ...obj2 };
+
+console.log("Merged Object:", obj3);
+// -------- REST WITH DESTRUCTURING --------
+let numbers = [1, 2, 3, 4, 5, 6];
+
+const [one, two, ...remaining] = numbers;
+
+console.log("First:", one);
+console.log("Second:", two);
+console.log("Remaining:", remaining);
+</script>
+
+</body>
+</html>
